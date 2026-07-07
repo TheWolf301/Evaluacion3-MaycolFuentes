@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./assets/images/nube.png" type="image/x-icon">
+    <link rel="stylesheet" href="./css/brite.css">
+    <link rel="stylesheet" href="./css/estilos.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="./js/jQuery v4.0.0.js"></script>
+    
+    <script src="./js/vehiculo.js"></script>
+
+    <title>Registrar Vehículo</title>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+        <div class="container-fluid">
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="./listado.html">Listado</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./formulario.html">Formulario Registro</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="./vehiculo_formulario.html">Registrar Vehículo</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <br>
+        <h1 class="text-primary text-center">Registro de Vehículo</h1>
+        <hr>
+
+        <form id="formVehiculo">
+            <div class="mb-3">
+                <label for="selectUsuario" class="form-label">Asignar Dueño (Usuario)*:</label>
+                <select class="form-select" id="selectUsuario" name="usuario" required>
+                    <option value="">-- Seleccione un usuario de la lista --</option>
+                </select>
+            </div>
+
+            <div class="row">
+                <div class="col mb-3">
+                    <label for="inputPatente" class="form-label">Patente*:</label>
+                    <input type="text" class="form-control" id="inputPatente" required placeholder="Ej: ABCD12">
+                </div>
+                <div class="col mb-3">
+                    <label for="inputMarca" class="form-label">Marca*:</label>
+                    <input type="text" class="form-control" id="inputMarca" required>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col mb-3">
+                    <label for="inputModelo" class="form-label">Modelo*:</label>
+                    <input type="text" class="form-control" id="inputModelo" required>
+                </div>
+                <div class="col mb-3">
+                    <label for="inputAño" class="form-label">Año*:</label>
+                    <input type="number" class="form-control" id="inputAño" required>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col mb-3">
+                    <label for="inputCombustible" class="form-label">Tipo de Combustible*:</label>
+                    <select class="form-select" id="inputCombustible" required>
+                        <option value="Bencina">Bencina</option>
+                        <option value="Diesel">Diesel</option>
+                        <option value="Híbrido">Híbrido</option>
+                        <option value="Eléctrico">Eléctrico</option>
+                    </select>
+                </div>
+                <div class="col mb-3">
+                    <label for="inputTransmision" class="form-label">Transmisión*:</label>
+                    <select class="form-select" id="inputTransmision" required>
+                        <option value="Manual">Manual</option>
+                        <option value="Automática">Automática</option>
+                    </select>
+                </div>
+                <div class="col mb-3">
+                    <label for="inputKilometraje" class="form-label">Kilometraje*:</label>
+                    <input type="number" class="form-control" id="inputKilometraje" required>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col d-flex justify-content-end">
+                    <button type="button" class="btn btn-secondary me-2" onclick="window.location.href='./listado.html'">Cancelar</button>
+                    <button type="submit" class="btn btn-success">Guardar Vehículo</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>
